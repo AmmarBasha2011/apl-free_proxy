@@ -1,0 +1,20 @@
+{
+  "name": "free_proxy",
+  "package": "free_proxy",
+  "version": "1.0.0",
+  "title": "مكتبة free_proxy — مكتبة fp للغة APL للغة APL",
+  "description": "مكتبة fp للغة APL. كلمات عربية للغة APL تلف حزمة fp.",
+  "entry": "free_proxy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "free_proxy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "free_proxy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-free_proxy"
+}
